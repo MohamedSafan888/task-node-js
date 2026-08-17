@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3000/products/1
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Gaming Laptop",
+      "price": 30000
+    }
+order: 3000

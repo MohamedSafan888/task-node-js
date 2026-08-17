@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3000/products
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Keyboard",
+      "price": 1200
+    }
+order: 2000

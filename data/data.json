@@ -2,13 +2,18 @@
   "products": [
     {
       "id": 1,
-      "name": "Laptop",
-      "price": 25000
+      "name": "Gaming Laptop",
+      "price": 30000
     },
     {
       "id": 2,
       "name": "Phone",
       "price": 15000
+    },
+    {
+      "id": 3,
+      "name": "Keyboard",
+      "price": 1200
     }
   ]
 }
